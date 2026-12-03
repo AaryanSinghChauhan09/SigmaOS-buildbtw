@@ -3,7 +3,7 @@ name = "SigmaOS-buildbtw"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "SigmaOS buildbtw component (Arch Linux inspired)"
+description = "SigmaOS buildbtw component (SigmaOS inspired)"
 upstream = ["https://github.com/archlinux/buildbtw"]
 
 [contract]

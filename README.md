@@ -1,6 +1,6 @@
 # SigmaOS-buildbtw
 
-SigmaOS buildbtw component (Arch Linux inspired)
+SigmaOS buildbtw component (SigmaOS inspired)
 
 - **Category:** DevOps
 - **Engine:** build_ci
