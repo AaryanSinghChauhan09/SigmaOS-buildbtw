@@ -118,7 +118,7 @@ mod tests {
         let id = q.enqueue("foo", vec![], "1.0");
         q.schedule_pending(4);
         q.get_mut(id).unwrap().transition(JobState::Built).unwrap();
-        q.get_mut(id).unwrap().transition(JobState::Failed).is_err(); // Built->Failed legal
+        assert!(q.get_mut(id).unwrap().transition(JobState::Failed).is_ok()); // Built->Failed legal
         let attn = q.needs_attention();
         assert_eq!(attn.len(), 1);
     }
