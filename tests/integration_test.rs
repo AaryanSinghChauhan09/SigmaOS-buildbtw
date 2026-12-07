@@ -15,7 +15,10 @@ fn test_job_lifecycle() {
 #[test]
 fn test_queue_scheduling() {
     let mut q = JobQueue::new();
-    let ra = RepoArch { repo: "extra".into(), arch: "x86_64".into() };
+    let ra = RepoArch {
+        repo: "extra".into(),
+        arch: "x86_64".into(),
+    };
     q.enqueue("pkg-a", vec![ra.clone()], "1.0");
     q.enqueue("pkg-b", vec![ra], "2.0");
     q.enqueue("pkg-c", vec![], "3.0");
@@ -27,10 +30,21 @@ fn test_queue_scheduling() {
 
 #[test]
 fn test_build_commands_per_target() {
-    let j = BuildJob::new(1, "foo", vec![
-        RepoArch { repo: "extra".into(), arch: "x86_64".into() },
-        RepoArch { repo: "multilib".into(), arch: "x86_64".into() },
-    ], "1.0");
+    let j = BuildJob::new(
+        1,
+        "foo",
+        vec![
+            RepoArch {
+                repo: "extra".into(),
+                arch: "x86_64".into(),
+            },
+            RepoArch {
+                repo: "multilib".into(),
+                arch: "x86_64".into(),
+            },
+        ],
+        "1.0",
+    );
     let cmds = j.build_commands();
     assert_eq!(cmds.len(), 2);
     assert!(cmds[0].2.contains("extra/x86_64"));

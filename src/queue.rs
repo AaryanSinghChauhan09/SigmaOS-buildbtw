@@ -32,7 +32,8 @@ impl JobQueue {
     pub fn enqueue(&mut self, pkgbase: &str, targets: Vec<RepoArch>, new_version: &str) -> u64 {
         let id = self.next_id;
         self.next_id += 1;
-        self.jobs.insert(id, BuildJob::new(id, pkgbase, targets, new_version));
+        self.jobs
+            .insert(id, BuildJob::new(id, pkgbase, targets, new_version));
         id
     }
 
@@ -99,7 +100,10 @@ mod tests {
     #[test]
     fn test_enqueue_and_schedule() {
         let mut q = JobQueue::new();
-        let ra = RepoArch { repo: "extra".into(), arch: "x86_64".into() };
+        let ra = RepoArch {
+            repo: "extra".into(),
+            arch: "x86_64".into(),
+        };
         q.enqueue("foo", vec![ra], "1.0");
         q.enqueue("bar", vec![], "2.0");
         let report = q.schedule_pending(1);
