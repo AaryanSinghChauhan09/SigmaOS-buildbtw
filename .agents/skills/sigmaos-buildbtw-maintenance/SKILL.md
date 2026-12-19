@@ -1,6 +1,6 @@
 ---
 name: sigmaos-buildbtw-maintenance
-description: Maintain SigmaOS-buildbtw (system): SigmaOS buildbtw component (SigmaOS inspired)
+description: "Maintain SigmaOS-buildbtw (system): SigmaOS buildbtw component (SigmaOS inspired)"
 ---
 
 # SigmaOS-buildbtw Maintenance & Parity Skill
