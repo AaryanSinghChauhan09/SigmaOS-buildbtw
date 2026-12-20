@@ -1,6 +1,6 @@
 # SigmaOS-buildbtw
 
-SigmaOS buildbtw component (SigmaOS inspired)
+Error types for the buildbtw component.
 
 ## Overview
 
