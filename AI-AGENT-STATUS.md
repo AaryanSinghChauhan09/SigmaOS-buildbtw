@@ -7,17 +7,17 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-buildbtw
-- **Description:** SigmaOS buildbtw component (SigmaOS inspired)
+- **Description:** Error types for the buildbtw component
 - **Implementation:** Rust crate — 5 source file(s), ~370 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** docs: fix AGENTS.md title component name (2026-12-20)
-- **Working tree:** clean
+- **Last commit:** docs(wiki): remove stray .bak migration artifacts (2026-12-20)
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-buildbtw.git
-- **Unpushed commits:** 0
+- **Unpushed commits:** 3
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** build-job-model, job-queue, build-scheduler
