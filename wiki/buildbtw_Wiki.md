@@ -4,7 +4,7 @@ SigmaOS buildbtw component (SigmaOS inspired)
 
 ## Component contract
 
-- **Provides:** build-job-model, job-queue, build-scheduler
+- **Provides:** `build-job-model`, `job-queue`, `build-scheduler`
 - **Maturity:** Implemented
 - **Language:** rust
 
