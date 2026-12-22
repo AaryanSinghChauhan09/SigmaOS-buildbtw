@@ -1,6 +1,6 @@
 # SigmaOS-buildbtw
 
-- **Description:** Error types for the buildbtw component
+- **Description:** Rust implementation of `archlinux/buildbtw`: the service that builds new
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 5 source file(s), ~370 non-empty LOC
 - **Tests:** `tests/` present
